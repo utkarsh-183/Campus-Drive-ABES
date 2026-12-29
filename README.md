@@ -163,7 +163,7 @@ See full report: [`docs/testing-report.md`](docs/testing-report.md), [`docs/demo
 
 - **Live Demo (Vercel Frontend):** https://campusdrive-weld.vercel.app
 - **Backend Health Endpoint (Render):** https://campusdrive-backend-q2i8.onrender.com/health
-- **Public GitHub Repository:** https://github.com/utsav568/Cloud_Computing_Project
+- **Public GitHub Repository:** https://github.com/utkarsh-183/Campus-Drive-ABES.git
 - **Demo Video (2–3 min):** `<TO_BE_ADDED_AFTER_RECORDING>`
 - **Evaluator Test Account (dedicated marking-only account):**
   - Email: `evaluator.campusdrive@gmail.com`
